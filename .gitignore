@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+expense-app/backend/.env
+node_modules/
+pm-debug.log*
+.DS_Store
+.idea/
+.vscode/
